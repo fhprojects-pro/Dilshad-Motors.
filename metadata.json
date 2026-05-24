@@ -1,0 +1,6 @@
+{
+  "name": "Dilshad Motors",
+  "description": "Premium automobile marketplace in Lahore. We list your car, filter for serious buyers, handle negotiations, and offer a handpicked collection of high-quality verified vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

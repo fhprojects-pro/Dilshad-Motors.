@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette of the requested professional brand colors */
+  --color-brand-blackishred: #1A1A1A; /* Charcoal Black (#1A1A1A) */
+  --color-brand-darkred: #E31B23;     /* Red (#E31B23) Core CTA Crimson Red */
+  --color-brand-brightred: #FF333A;   /* interactive hover state Crimson */
+  --color-brand-cream: #FFFFFF;       /* Pure White Main Background */
+  --color-brand-cream-darker: #E5E5EA; /* Light gray neutral borders/shading */
+  --color-brand-cream-soft: #F5F5F7;   /* Light Gray (#F5F5F7) Alternate Background */
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    transition: background-color 0.5s ease, color 0.5s ease;
+  }
+}
+
+/* Eye-catchy custom developer glow effects */
+.glow-premium {
+  box-shadow: 0 0 25px -5px rgba(227, 27, 35, 0.3);
+}
+
+.glow-premium-hover:hover {
+  box-shadow: 0 0 35px 2px rgba(255, 51, 58, 0.5);
+  transition: all 0.3s ease;
+}
+
+.text-glow-red {
+  text-shadow: 0 0 12px rgba(227, 27, 35, 0.5);
+}
+
+.glassmorphism-dark {
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(227, 27, 35, 0.2);
+}
+
+.glassmorphism-light {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(227, 27, 35, 0.1);
+}
+
+/* Custom scrollbar matching core brand */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #E31B23;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF333A;
+}
